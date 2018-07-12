@@ -33,6 +33,7 @@ Users can create a secret with the application.
 
 Users can see a secret if they have the _Link for share_. Users can use the url in their browser and the secret will show.
 
-
+**Expiration of a secret**
+A secret will be remove from the platform if the _expiration time_ has pass from the creation of the secret.
 
 
