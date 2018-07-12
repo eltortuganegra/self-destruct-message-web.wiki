@@ -10,6 +10,7 @@ A user is somebody who wants to share sensitive information through the platform
 A secret is a piece of sensitive information that users want share. It is compound by:
 * Message: it is a text which includes sensitive information.
 * Expiration time: defines the time span during which the secret is available in the platform.
+A secret must can know its expiration date.
 
 
 **Message**
