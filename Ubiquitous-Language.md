@@ -31,6 +31,8 @@ Users can create a secret with the application.
 
 **See a secret**
 
-Users can see a secret if they have the _Link for share_.
+Users can see a secret if they have the _Link for share_. Users can use the url in their browser and the secret will show.
+
+
 
 
