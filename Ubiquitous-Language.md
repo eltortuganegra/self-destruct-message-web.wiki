@@ -24,3 +24,13 @@ Expiration time define how much time that secret is enable in the platform. Afte
 **Link for share**
 
 Link for share is the 'url' that is created when users create a secret. If users access to this 'url' then they can see the secret. The secret is shown only one time.
+
+**Create a secret**
+
+Users can create a secret with the application. 
+
+**See a secret**
+
+Users can see a secret if they have the _Link for share_.
+
+
