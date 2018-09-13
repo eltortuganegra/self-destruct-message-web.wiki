@@ -37,3 +37,6 @@ Users can unveil a secret if they have the _Link to share_. Users can use the ur
 
 **Expiration of a secret**
 A secret will be remove from the platform if the _expiration time_ has passed from the creation of this secret.
+
+**Email**
+An email can be sent with the link for see the secret.
